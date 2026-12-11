@@ -65,3 +65,14 @@ This project demonstrates practical skills in data analysis, business interpreta
 **Project Category:** Business & Data Analytics  
 **Dataset:** Fictional / Illustrative  
 **Author:** Abhishek Suvarna
+## Download Excel Workbook
+
+[Download Retail Sales Analysis Workbook](retail-sales-analysis.xlsx)
+
+## Workbook Contents
+- 500 sample sales records
+- Product-wise analysis
+- Region-wise analysis
+- Monthly sales trends
+- Customer analysis
+- Interactive-style dashboard with charts
